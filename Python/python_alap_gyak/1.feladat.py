@@ -1,0 +1,1 @@
+print("A nadrág eredeti ára:", (3600/0.75)/1.2, "Ft")

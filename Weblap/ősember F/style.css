@@ -1,0 +1,36 @@
+body{
+    background-color: moccasin;
+    color: navy;
+}
+
+#osembercim{
+    text-align: center;
+}
+
+#neancim{
+    text-align: center;
+    width: 400px;
+    margin: auto;
+    border-bottom: 2px solid black;
+}
+
+#ember{
+    border: 1px solid black;
+    display: block;
+    margin: auto;
+}
+
+#rajz{
+    display: block;
+    margin: auto;
+    border: 1px solid black;
+}
+
+#masodikbekezdes{
+    text-align: left;
+}
+
+table{
+    width: 700px;
+    margin: auto;
+}

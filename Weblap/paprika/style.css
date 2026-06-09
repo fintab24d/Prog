@@ -1,0 +1,44 @@
+body {
+    background-color: #FFEFD5;
+    color: #8B4513;
+    text-wrap: break-word;
+}
+
+#cimkep {
+    border: 1px solid #8B4513;
+    margin-right: 10px;
+}
+
+table {
+    width: 300px;
+    border: 1px solid;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid;
+}
+
+table th:nth-child(2),
+table td:nth-child(2) {
+    width: 120px;
+}
+
+.green {
+    background-color: #90EE90;
+}
+
+.yellow {
+    background-color: #FFFFE0;
+}
+
+.red {
+    background-color: #FFB6C6;
+}
+
+.purple {
+    background-color: #E6D8FF;
+}

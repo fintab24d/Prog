@@ -1,0 +1,2 @@
+osszeg=int(input("Pénzösszeg:"))
+

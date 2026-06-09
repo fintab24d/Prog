@@ -1,0 +1,3 @@
+Diákok száma: 25
+Legmagasabb: Csaba Kiss
+Átlag életkor: 17.32
